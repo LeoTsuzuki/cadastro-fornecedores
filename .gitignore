@@ -1,0 +1,28 @@
+# ─── Java compilado ───────────────────────────────────────
+*.class
+*.jar
+!lib/*.jar
+
+# ─── NetBeans build ────────────────────────────────────────
+build/
+dist/
+nbproject/private/
+nbproject/Makefile-*.mk
+nbproject/Package-*.bash
+nbbuild/
+
+# ─── IDEs ──────────────────────────────────────────────────
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.launch
+
+# ─── OS ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs ──────────────────────────────────────────────────
+*.log
